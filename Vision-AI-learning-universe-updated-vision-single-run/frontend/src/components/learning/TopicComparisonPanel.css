@@ -1,0 +1,136 @@
+/* AI Learning Universe — Topic Comparison Panel (Cinematic Deep Space) */
+
+.topic-comparison {
+  background-color: rgba(7, 19, 41, 0.85);
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.topic-comparison__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.topic-comparison__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(3, 4, 10, 0.8);
+  border: 1px solid #1E293B;
+}
+
+.topic-comparison__kicker {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #FACC15;
+}
+
+.topic-comparison__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #F8FAFC;
+}
+
+.comparison-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+  text-align: left;
+}
+
+.comparison-table th {
+  background-color: rgba(3, 4, 10, 0.9);
+  padding: 12px 16px;
+  font-weight: 600;
+  color: #CBD5E1;
+  border-bottom: 1px solid #1E293B;
+}
+
+.comparison-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(30, 41, 59, 0.6);
+  line-height: 1.5;
+  color: #94A3B8;
+}
+
+.comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+.comp-dim {
+  font-weight: 600;
+  color: #F8FAFC;
+  width: 25%;
+}
+
+.comp-val-a {
+  color: #38BDF8;
+  width: 37.5%;
+}
+
+.comp-val-b {
+  color: #CBD5E1;
+  width: 37.5%;
+}
+
+/* When to use */
+.comparison-when-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.when-card {
+  background-color: rgba(3, 4, 10, 0.6);
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.when-card--a {
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+.when-card--b {
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.when-card__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #F8FAFC;
+  margin-bottom: 8px;
+}
+
+.when-card__text {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #94A3B8;
+}
+
+@media (max-width: 768px) {
+  .comparison-when-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,479 @@
+/* Warm Dark Study — AI Dictionary */
+
+.dictionary {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dictionary__header {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  background: var(--bg-card, #171B22);
+  border: 1px solid var(--border-color, #262C36);
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dictionary__title-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dictionary__icon-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent-warm, #F59E0B);
+}
+
+.dictionary__title {
+  font-family: var(--font-heading, 'Newsreader', Georgia, serif);
+  font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+  font-weight: 600;
+  color: var(--text-primary, #F3F4F6);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.01em;
+}
+
+.dictionary__desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary, #B0B7C3);
+  margin: 0;
+  max-width: 760px;
+  line-height: 1.55;
+}
+
+/* Search Bar */
+.dictionary__search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dictionary__search-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--text-muted, #7C8594);
+  pointer-events: none;
+}
+
+.dictionary__search-input {
+  width: 100%;
+  padding: 12px 70px 12px 42px;
+  background: #12151A;
+  border: 1px solid var(--border-color, #262C36);
+  border-radius: 6px;
+  color: var(--text-primary, #F3F4F6);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.dictionary__search-input:focus {
+  border-color: var(--accent-primary, #10B981);
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.15);
+}
+
+.dictionary__search-clear {
+  position: absolute;
+  right: 12px;
+  padding: 4px 10px;
+  background: #171B22;
+  border: 1px solid var(--border-color, #262C36);
+  border-radius: 4px;
+  color: var(--text-secondary, #B0B7C3);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+/* Filters */
+.dictionary__filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dictionary__domain-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.dict-domain-tab {
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: #12151A;
+  border: 1px solid var(--border-color, #262C36);
+  color: var(--text-secondary, #B0B7C3);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.dict-domain-tab:hover {
+  background: var(--bg-hover, #1E232C);
+  color: var(--text-primary, #F3F4F6);
+}
+
+.dict-domain-tab--active {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: var(--accent-primary, #10B981);
+  color: var(--accent-primary, #10B981);
+  font-weight: 600;
+}
+
+.dictionary__level-pills {
+  display: flex;
+  gap: 6px;
+}
+
+.dict-level-pill {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid var(--border-color, #262C36);
+  color: var(--text-secondary, #B0B7C3);
+  font-size: 0.775rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dict-level-pill:hover {
+  color: var(--text-primary, #F3F4F6);
+  border-color: var(--border-light, #384252);
+}
+
+.dict-level-pill--active {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: var(--accent-info, #38BDF8);
+  color: var(--accent-info, #38BDF8);
+}
+
+.dictionary__meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary, #B0B7C3);
+}
+
+.dictionary__count strong {
+  color: var(--text-primary, #F3F4F6);
+  font-family: var(--font-code, 'JetBrains Mono', monospace);
+}
+
+/* Layout with Alpha Jump */
+.dictionary__layout {
+  display: grid;
+  grid-template-columns: 1fr 48px;
+  gap: 20px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .dictionary__layout {
+    grid-template-columns: 1fr;
+  }
+  .dictionary__alpha-nav {
+    display: none;
+  }
+}
+
+.dictionary__sections {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.dictionary__letter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dictionary__letter-anchor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dictionary__letter-char {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-primary, #10B981);
+  font-family: var(--font-code, 'JetBrains Mono', monospace);
+}
+
+.dictionary__letter-line {
+  flex: 1;
+  height: 1px;
+  background: var(--border-color, #262C36);
+}
+
+/* Cards Grid */
+.dictionary__cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.dict-card {
+  padding: 18px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid var(--border-color, #262C36) !important;
+  background: var(--bg-card, #171B22) !important;
+  border-radius: 8px !important;
+}
+
+.dict-card:hover {
+  transform: translateY(-2px);
+  background: var(--bg-hover, #1E232C) !important;
+  border-color: var(--border-light, #384252) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.dict-card--expanded {
+  border-color: var(--accent-primary, #10B981) !important;
+}
+
+.dict-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.dict-card__title-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dict-card__icon {
+  font-size: 1.3rem;
+}
+
+.dict-card__title {
+  font-family: var(--font-heading, 'Newsreader', Georgia, serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary, #F3F4F6);
+  margin: 0;
+}
+
+.dict-card__category {
+  font-size: 0.75rem;
+  color: var(--text-muted, #7C8594);
+}
+
+.dict-card__badges {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.dict-card__definition {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #B0B7C3);
+  line-height: 1.55;
+  margin: 0;
+  flex: 1;
+}
+
+/* Expanded section */
+.dict-card__expanded-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color, #262C36);
+}
+
+.dict-card__formulas {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dict-card__label {
+  font-size: 0.725rem;
+  text-transform: uppercase;
+  color: var(--accent-warm, #F59E0B);
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.dict-card__section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dict-card__text {
+  font-size: 0.85rem;
+  color: var(--text-primary, #F3F4F6);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.dict-card__text--example {
+  background: #12151A;
+  border-left: 2px solid var(--accent-info, #38BDF8);
+  padding: 8px 12px;
+  border-radius: 0 6px 6px 0;
+  color: var(--text-secondary, #B0B7C3);
+  font-size: 0.82rem;
+}
+
+.dict-card__related-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.dict-related-chip {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #12151A;
+  border: 1px solid var(--border-color, #262C36);
+  color: var(--accent-info, #38BDF8);
+  font-size: 0.75rem;
+  font-family: var(--font-code, 'JetBrains Mono', monospace);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dict-related-chip:hover {
+  background: var(--bg-hover, #1E232C);
+  border-color: var(--accent-primary, #10B981);
+  color: var(--accent-primary, #10B981);
+}
+
+.dict-card__code {
+  display: block;
+  font-family: var(--font-code, 'JetBrains Mono', monospace);
+  font-size: 0.8rem;
+  background: #12151A;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: var(--accent-info, #38BDF8);
+  border: 1px solid var(--border-color, #262C36);
+}
+
+.dict-card__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dict-card__foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2px;
+}
+
+.dict-card__toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary, #B0B7C3);
+  font-size: 0.75rem;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.dict-card__toggle-btn:hover {
+  color: var(--accent-primary, #10B981);
+}
+
+/* Alpha Quick Jump Sidebar */
+.dictionary__alpha-nav {
+  position: sticky;
+  top: 80px;
+}
+
+.dictionary__alpha-nav-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--bg-sidebar, #12151A);
+  border: 1px solid var(--border-color, #262C36);
+  border-radius: 6px;
+  padding: 6px 4px;
+}
+
+.alpha-btn {
+  background: transparent;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-family: var(--font-code, 'JetBrains Mono', monospace);
+  color: var(--text-secondary, #B0B7C3);
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: all 0.15s ease;
+}
+
+.alpha-btn:hover:not(:disabled) {
+  background: var(--bg-hover, #1E232C);
+  color: var(--text-primary, #F3F4F6);
+}
+
+.alpha-btn--active {
+  color: var(--accent-primary, #10B981);
+  font-weight: 700;
+}
+
+.alpha-btn--disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.dictionary__empty {
+  padding: 60px 20px;
+  text-align: center;
+  background: var(--bg-card, #171B22);
+  border: 1px dashed var(--border-color, #262C36);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.dictionary__empty h3 {
+  font-family: var(--font-heading, 'Newsreader', Georgia, serif);
+  color: var(--text-primary, #F3F4F6);
+  margin: 0;
+}
+
+.dictionary__empty p {
+  color: var(--text-secondary, #B0B7C3);
+  margin: 0;
+  max-width: 440px;
+}

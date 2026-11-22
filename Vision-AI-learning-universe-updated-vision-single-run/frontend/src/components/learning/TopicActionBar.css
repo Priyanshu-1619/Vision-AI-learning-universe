@@ -1,0 +1,98 @@
+/* AI Learning Universe — Topic Action Bar (Cinematic Deep Space) */
+
+.topic-action-bar {
+  background-color: rgba(7, 19, 41, 0.9);
+  border: 1px solid #1E293B;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 32px;
+  backdrop-filter: blur(8px);
+}
+
+.topic-action-bar__label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748B;
+  margin-bottom: 12px;
+}
+
+.topic-action-bar__buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.action-bar-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: rgba(3, 4, 10, 0.7);
+  border: 1px solid #1E293B;
+  color: #CBD5E1;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.action-bar-btn:hover {
+  background-color: #0B1F42;
+  border-color: var(--btn-accent);
+  color: #F8FAFC;
+  transform: translateY(-1px);
+}
+
+.action-bar-btn--active {
+  background-color: rgba(11, 31, 66, 0.95);
+  border-color: var(--btn-accent);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.2);
+  color: #F8FAFC;
+}
+
+.action-bar-btn__icon {
+  color: var(--btn-accent);
+  flex-shrink: 0;
+}
+
+.action-bar-btn__text {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.action-bar-btn__main {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.action-bar-btn__sub {
+  font-size: 0.6875rem;
+  color: #64748B;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 1200px) {
+  .topic-action-bar__buttons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .topic-action-bar__buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .topic-action-bar__buttons {
+    grid-template-columns: 1fr;
+  }
+}

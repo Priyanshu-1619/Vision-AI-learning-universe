@@ -1,0 +1,27 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  transition: background-color var(--transition), border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.card--hoverable:hover {
+  background: var(--surface-hover);
+  border-color: #384252;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.card--glow-cyan.card--hoverable:hover {
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.card--glow-purple.card--hoverable:hover {
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+.card--glow-blue.card--hoverable:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+}

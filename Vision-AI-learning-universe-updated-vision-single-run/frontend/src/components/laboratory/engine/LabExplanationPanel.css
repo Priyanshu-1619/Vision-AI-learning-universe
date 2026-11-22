@@ -1,0 +1,129 @@
+/* LabExplanationPanel CSS */
+
+.lab-explanation-panel {
+  background: rgba(7, 19, 41, 0.65);
+  border: 1px solid #1E293B;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.explanation-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.explanation-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #F8FAFC;
+}
+
+.explanation-lang-toggle {
+  display: flex;
+  gap: 4px;
+}
+
+.lang-pill {
+  background: transparent;
+  border: 1px solid #1E293B;
+  border-radius: 4px;
+  color: #94A3B8;
+  font-size: 0.72rem;
+  padding: 2px 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lang-pill:hover {
+  color: #38BDF8;
+}
+
+.lang-pill--active {
+  background: rgba(37, 99, 235, 0.25);
+  color: #38BDF8;
+  border-color: #2563EB;
+}
+
+.explanation-content-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exp-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.exp-section-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #94A3B8;
+}
+
+.exp-section-text {
+  font-size: 0.78rem;
+  color: #F8FAFC;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.exp-axes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.exp-axis-box {
+  background: rgba(3, 4, 10, 0.5);
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.axis-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.axis-desc {
+  font-size: 0.72rem;
+  color: #94A3B8;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.exp-takeaway-box {
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 6px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.takeaway-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #38BDF8;
+}
+
+.takeaway-text {
+  font-size: 0.78rem;
+  color: #F8FAFC;
+  margin: 0;
+  line-height: 1.4;
+}

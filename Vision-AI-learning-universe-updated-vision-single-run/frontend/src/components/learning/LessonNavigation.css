@@ -1,0 +1,258 @@
+.lesson-navigation-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.lesson-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.lesson-nav-spacer {
+  flex: 1;
+  min-width: 140px;
+}
+
+.lesson-nav-arrow-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 18px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transition);
+  max-width: 320px;
+  flex: 1;
+}
+
+.lesson-nav-arrow-btn:hover {
+  background-color: var(--surface-hover);
+  border-color: #384252;
+  color: var(--text-primary);
+}
+
+.lesson-nav-arrow-btn--next {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.lesson-nav-btn-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.lesson-nav-btn-sub {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.lesson-nav-btn-title {
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lesson-nav-complete-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background-color: transparent;
+  border: 1px solid var(--accent-emerald);
+  color: var(--accent-emerald);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.lesson-nav-complete-btn:hover {
+  background-color: rgba(16, 185, 129, 0.12);
+}
+
+.lesson-nav-complete-btn--done {
+  background-color: var(--accent-emerald);
+  color: #0D0F12;
+}
+
+/* Recommended Next Step Card */
+.lesson-recommended-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px 28px;
+  cursor: pointer;
+}
+
+.lesson-recommended__content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.lesson-recommended__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-amber);
+}
+
+.lesson-recommended__title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.lesson-recommended__desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.lesson-recommended__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background-color: var(--accent-emerald);
+  border: none;
+  color: #0D0F12;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+}
+
+.lesson-recommended__action:hover {
+  background-color: #059669;
+  color: #FFFFFF;
+}
+
+/* Related Topics */
+.lesson-related-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.lesson-related__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.lesson-related__chips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.lesson-related-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transition);
+}
+
+.lesson-related-chip:hover {
+  background-color: var(--surface-hover);
+  border-color: #384252;
+  color: var(--text-primary);
+}
+
+.lesson-related-chip__icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.lesson-related-chip__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-related-chip__title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lesson-related-chip__meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.lesson-related-chip__arrow {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .lesson-nav-bar {
+    flex-direction: column;
+  }
+  .lesson-nav-arrow-btn {
+    max-width: 100%;
+    width: 100%;
+  }
+  .lesson-nav-complete-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .lesson-recommended-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

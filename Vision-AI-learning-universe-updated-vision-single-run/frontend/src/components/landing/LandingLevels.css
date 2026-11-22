@@ -1,0 +1,128 @@
+/* AI Learning Universe — Landing Levels (Warm Dark Study) */
+
+.landing-levels {
+  padding: 5rem 1.75rem;
+  background: var(--bg);
+  position: relative;
+  border-top: 1px solid var(--border);
+}
+
+.landing-levels__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.landing-levels__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.level-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.level-card:hover {
+  transform: translateY(-2px);
+  border-color: #384252;
+  background: var(--surface-hover);
+}
+
+.level-card--selected {
+  border-color: var(--level-accent, var(--accent-emerald));
+  background: #171E27;
+}
+
+.level-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.level-card__icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--level-accent, var(--accent-emerald));
+}
+
+.level-card__tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.level-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.level-card__desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0;
+  flex: 1;
+}
+
+.level-card__topics {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.level-card__topic-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.level-card__footer {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.level-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.level-card--selected .level-card__cta {
+  color: var(--level-accent, var(--accent-emerald));
+}
+
+@media (max-width: 900px) {
+  .landing-levels__grid {
+    grid-template-columns: 1fr;
+  }
+}

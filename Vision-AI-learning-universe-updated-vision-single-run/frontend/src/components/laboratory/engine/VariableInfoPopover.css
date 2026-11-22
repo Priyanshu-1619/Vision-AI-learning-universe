@@ -1,0 +1,252 @@
+/* VariableInfoPopover CSS — Warm Dark Study Aesthetic */
+
+.variable-interactive-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.15s ease;
+}
+
+.variable-interactive-content {
+  flex: 1;
+}
+
+.btn-var-inline-info {
+  background: transparent;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  color: #7C8594;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.btn-var-inline-info:hover {
+  background: rgba(56, 189, 248, 0.15);
+  border-color: #38BDF8;
+  color: #38BDF8;
+}
+
+/* Modal Backdrop */
+.var-info-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(13, 15, 18, 0.75);
+  backdrop-filter: blur(6px);
+  z-index: 9999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: varFadeIn 0.18s ease-out;
+}
+
+@keyframes varFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.var-info-card {
+  background: #171B22;
+  border: 1px solid #262C36;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+  color: #F3F4F6;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.var-info-header {
+  padding: 16px 20px;
+  background: #12151A;
+  border-bottom: 1px solid #262C36;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.var-info-header__left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.var-info-category {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #38BDF8;
+}
+
+.var-info-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.var-info-name {
+  font-family: Newsreader, Georgia, serif;
+  font-size: 1.1875rem;
+  font-weight: 600;
+  color: #F3F4F6;
+  margin: 0;
+}
+
+.var-info-symbol {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8125rem;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #38BDF8;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.btn-var-close {
+  background: transparent;
+  border: none;
+  color: #7C8594;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+}
+
+.btn-var-close:hover {
+  color: #F3F4F6;
+  background: #1E232C;
+}
+
+.var-info-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.var-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.var-section-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #B0B7C3;
+}
+
+.var-section-text {
+  font-size: 0.84375rem;
+  line-height: 1.55;
+  color: #F3F4F6;
+  margin: 0;
+}
+
+.var-effects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+@media (max-width: 500px) {
+  .var-effects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.var-effect-box {
+  padding: 12px;
+  border-radius: 6px;
+  background: #12151A;
+  border: 1px solid #262C36;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.var-effect-box--increase {
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.var-effect-box--decrease {
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.effect-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.effect-desc {
+  font-size: 0.78125rem;
+  line-height: 1.45;
+  color: #B0B7C3;
+  margin: 0;
+}
+
+.var-info-footer {
+  padding: 12px 20px;
+  background: #12151A;
+  border-top: 1px solid #262C36;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.var-tip-hint {
+  font-size: 0.6875rem;
+  color: #7C8594;
+}
+
+.btn-var-done {
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: #1E232C;
+  border: 1px solid #262C36;
+  color: #F3F4F6;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-var-done:hover {
+  background: #28303C;
+  border-color: #38BDF8;
+  color: #38BDF8;
+}

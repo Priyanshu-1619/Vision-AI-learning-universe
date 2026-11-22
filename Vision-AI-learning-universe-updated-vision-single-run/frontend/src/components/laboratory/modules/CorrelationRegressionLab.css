@@ -1,0 +1,101 @@
+/* CorrelationRegressionLab CSS */
+
+.corr-reg-lab-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.view-mode-bar {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-view-mode {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: #03040A;
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  color: #94A3B8;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-view-mode:hover {
+  color: #38BDF8;
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.btn-view-mode--active {
+  background: rgba(37, 99, 235, 0.25);
+  border-color: #2563EB;
+  color: #38BDF8;
+}
+
+.reg-sliders-panel {
+  background: rgba(7, 19, 41, 0.7);
+  border: 1px solid #1E293B;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reg-slider-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.reg-slider-control {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reg-slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+.reg-pill-group {
+  display: flex;
+  gap: 6px;
+}
+
+.reg-type-btn {
+  padding: 4px 10px;
+  background: #03040A;
+  border: 1px solid #1E293B;
+  border-radius: 4px;
+  color: #94A3B8;
+  font-size: 0.72rem;
+  font-family: 'JetBrains Mono', monospace;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reg-type-btn:hover {
+  color: #38BDF8;
+}
+
+.reg-type-btn--active {
+  background: #2563EB;
+  border-color: #38BDF8;
+  color: #FFFFFF;
+}
+
+.reg-slider-control input[type='range'] {
+  width: 100%;
+  accent-color: #38BDF8;
+  cursor: pointer;
+}

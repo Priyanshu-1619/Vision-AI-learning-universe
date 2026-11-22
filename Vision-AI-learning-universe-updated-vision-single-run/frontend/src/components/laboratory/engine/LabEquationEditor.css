@@ -1,0 +1,163 @@
+/* LabEquationEditor CSS */
+
+.lab-equation-editor {
+  background: rgba(7, 19, 41, 0.65);
+  border: 1px solid #1E293B;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.equation-editor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.equation-editor-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #F8FAFC;
+}
+
+.btn-equation-reset {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  background: transparent;
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  color: #94A3B8;
+  font-size: 0.72rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-equation-reset:hover {
+  background: rgba(56, 189, 248, 0.1);
+  color: #38BDF8;
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.equation-input-wrap {
+  display: flex;
+  align-items: center;
+  background: #03040A;
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+  padding: 4px 10px;
+  gap: 8px;
+}
+
+.equation-prefix {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875rem;
+  color: #38BDF8;
+  font-weight: 600;
+}
+
+.equation-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #F8FAFC;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875rem;
+}
+
+.equation-input--error {
+  color: #EF4444;
+}
+
+.equation-error-banner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.75rem;
+  color: #FCA5A5;
+}
+
+.equation-preview-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(3, 4, 10, 0.5);
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #1E293B;
+  font-size: 0.75rem;
+}
+
+.preview-label {
+  color: #94A3B8;
+}
+
+.preview-tex {
+  color: #38BDF8;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+}
+
+.equation-dynamic-vars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #1E293B;
+}
+
+.dynamic-vars-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #F8FAFC;
+}
+
+.dynamic-vars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.var-slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.var-slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+
+.var-name {
+  color: #94A3B8;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+}
+
+.var-val {
+  color: #FACC15;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.var-slider-input {
+  width: 100%;
+  accent-color: #38BDF8;
+  cursor: pointer;
+}

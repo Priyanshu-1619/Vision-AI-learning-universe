@@ -1,0 +1,129 @@
+.right-learning-panel {
+  width: 240px;
+  position: sticky;
+  top: calc(var(--topbar-height) + 24px);
+  max-height: calc(100vh - var(--topbar-height) - 48px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-shrink: 0;
+  padding-left: 20px;
+  border-left: 1px solid var(--border);
+}
+
+.right-panel__block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.right-panel__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.right-panel__icon {
+  color: var(--accent-sky);
+}
+
+.right-panel__toc-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.right-panel__toc-link {
+  background: transparent;
+  border: none;
+  border-left: 2px solid transparent;
+  padding: 4px 10px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition);
+  border-radius: 0 4px 4px 0;
+}
+
+.right-panel__toc-link:hover {
+  color: var(--text-primary);
+  background-color: var(--surface-hover);
+}
+
+.right-panel__toc-link--active {
+  border-left-color: var(--accent-emerald);
+  color: var(--accent-emerald);
+  font-weight: 600;
+  background-color: rgba(16, 185, 129, 0.08);
+}
+
+.right-panel__outcomes-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.right-panel__outcome-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.outcome-bullet {
+  color: var(--accent-emerald);
+}
+
+.right-panel__formula-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-primary);
+  overflow-x: auto;
+}
+
+.right-panel__block--actions {
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.right-panel__action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+  text-align: left;
+}
+
+.right-panel__action-btn:hover {
+  background-color: var(--surface-hover);
+  color: var(--text-primary);
+  border-color: #384252;
+}
+
+@media (max-width: 1200px) {
+  .right-learning-panel {
+    display: none;
+  }
+}

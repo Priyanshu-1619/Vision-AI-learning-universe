@@ -1,0 +1,109 @@
+.concept-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  transition: all var(--transition);
+}
+
+.concept-card--completed {
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+.concept-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.concept-card__icon-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.concept-card__icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.concept-card__check {
+  color: var(--accent-emerald);
+  display: inline-flex;
+}
+
+.concept-card__badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.concept-card__domain-tag {
+  font-size: 0.7rem;
+  text-transform: capitalize;
+  color: var(--text-muted);
+  background: var(--surface-hover);
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.concept-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+
+.concept-card__category {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+
+.concept-card__definition {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.concept-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+  font-size: 0.8rem;
+}
+
+.concept-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-muted);
+}
+
+.concept-card__link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-sky);
+  font-weight: 500;
+  transition: transform var(--transition);
+}
+
+.concept-card:hover .concept-card__link {
+  color: var(--accent-emerald);
+  transform: translateX(3px);
+}

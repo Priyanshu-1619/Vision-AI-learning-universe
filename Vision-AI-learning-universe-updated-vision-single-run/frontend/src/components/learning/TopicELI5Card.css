@@ -1,0 +1,94 @@
+/* AI Learning Universe — Topic ELI5 Card (Cinematic Deep Space) */
+
+.topic-eli5-card {
+  background-color: rgba(7, 19, 41, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.topic-eli5-card__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.topic-eli5-card__icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(3, 4, 10, 0.8);
+  border: 1px solid #1E293B;
+  flex-shrink: 0;
+}
+
+.topic-eli5-card__kicker {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #FACC15;
+}
+
+.topic-eli5-card__title {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #F8FAFC;
+}
+
+.topic-eli5-card__lead {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: #E2E8F0;
+  margin-bottom: 20px;
+}
+
+/* 3-Column Intuition Grid */
+.topic-eli5-card__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.eli5-grid-item {
+  background-color: rgba(3, 4, 10, 0.65);
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.eli5-grid-item--analogy {
+  border-color: rgba(250, 204, 21, 0.3);
+  background-color: rgba(250, 204, 21, 0.04);
+}
+
+.eli5-grid-item__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #CBD5E1;
+  margin-bottom: 8px;
+}
+
+.eli5-grid-item__text {
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: #94A3B8;
+}
+
+@media (max-width: 860px) {
+  .topic-eli5-card__grid {
+    grid-template-columns: 1fr;
+  }
+}

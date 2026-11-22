@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  /* Cinematic Deep Space Palette */
+  --deep-space-black: #03040A;
+  --void-black: #000000;
+  --deep-navy: #071329;
+  --royal-navy: #0B1F42;
+
+  /* Surfaces & Canvas */
+  --bg-deep: #000000;
+  --bg-primary: #03040A;
+  --bg: #03040A;
+  --sidebar-bg: #071329;
+  --bg-surface: #071329;
+  --surface: #071329;
+  --surface-hover: #0B1F42;
+  --surface-elevated: #0B1F42;
+  --border: #1E293B;
+  --border-subtle: rgba(30, 41, 59, 0.7);
+  --border-focus: #2563EB;
+  --border-highlight: rgba(56, 189, 248, 0.28);
+
+  /* Typography */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  /* Cinematic Accents */
+  --accent-cobalt: #2563EB;
+  --accent-electric: #38BDF8;
+  --accent-cyan: #22D3EE;
+  --accent-yellow: #FACC15;
+  --primary-accent: #2563EB;
+  --accent-primary: #2563EB;
+  --accent-info: #38BDF8;
+  --accent-sky: #38BDF8;
+  --accent-blue: #2563EB;
+  --accent-emerald: #10B981;
+  --accent-warm: #FACC15;
+  --accent-amber: #FACC15;
+
+  /* Domain Accents */
+  --ds-accent: #22D3EE;
+  --ds-glow: rgba(34, 211, 238, 0.15);
+  --ml-accent: #38BDF8;
+  --ml-glow: rgba(56, 189, 248, 0.15);
+  --dl-accent: #818CF8;
+  --dl-glow: rgba(129, 140, 248, 0.15);
+
+  /* Layout Dimensions */
+  --sidebar-width: 260px;
+  --sidebar-collapsed: 72px;
+  --topbar-height: 64px;
+  --radius-card: 8px;
+  --radius-btn: 8px;
+  --radius-input: 8px;
+  --transition: 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Subtle Shadows & Atmospheric Glows */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.6);
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --shadow-elevated: 0 12px 36px rgba(0, 0, 0, 0.7);
+  --glow-electric: 0 0 24px rgba(37, 99, 235, 0.2);
+  --glow-cyan: 0 0 20px rgba(34, 211, 238, 0.18);
+  --glow-blue: 0 0 24px rgba(56, 189, 248, 0.2);
+
+  /* Fonts */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', Menlo, Monaco, Consolas, monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom Text Selection */
+::selection {
+  background-color: rgba(37, 99, 235, 0.45);
+  color: #FFFFFF;
+}
+
+/* Custom Themed Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #03040A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--accent-electric);
+  outline-offset: 2px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

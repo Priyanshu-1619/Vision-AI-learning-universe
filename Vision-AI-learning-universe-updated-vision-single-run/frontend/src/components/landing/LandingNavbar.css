@@ -1,0 +1,218 @@
+/* AI Learning Universe — Landing Navbar (Cinematic Deep Space) */
+
+.landing-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(7, 19, 41, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(30, 41, 59, 0.8);
+  transition: all 0.2s ease;
+}
+
+.landing-nav--scrolled {
+  background: rgba(3, 4, 10, 0.94);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+}
+
+.landing-nav__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* Brand */
+.landing-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+}
+
+.landing-nav__logo-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.18);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-nav__logo-icon {
+  color: #38BDF8;
+}
+
+.landing-nav__brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-nav__brand-title {
+  font-family: var(--font-heading);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #F8FAFC;
+  line-height: 1.2;
+}
+
+.landing-nav__brand-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #22D3EE;
+}
+
+/* Desktop Links */
+.landing-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.landing-nav__link-btn {
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.landing-nav__link-btn:hover {
+  background: rgba(11, 31, 66, 0.8);
+  color: #38BDF8;
+}
+
+/* Right Controls */
+.landing-nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.landing-nav__search-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: rgba(3, 4, 10, 0.7);
+  border: 1px solid #1E293B;
+  color: #94A3B8;
+  font-size: 0.8125rem;
+  transition: all var(--transition);
+}
+
+.landing-nav__search-btn:hover {
+  border-color: #2563EB;
+  color: #F8FAFC;
+}
+
+.landing-nav__search-hint {
+  font-size: 0.75rem;
+  color: #64748B;
+}
+
+.landing-nav__signin-btn {
+  padding: 7px 16px;
+  border-radius: 6px;
+  background: #2563EB;
+  border: 1px solid #38BDF8;
+  color: #FFFFFF;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  transition: all var(--transition);
+}
+
+.landing-nav__signin-btn:hover {
+  background: #1D4ED8;
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.45);
+}
+
+.landing-nav__user-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(7, 19, 41, 0.9);
+  border: 1px solid #1E293B;
+  font-size: 0.8125rem;
+  color: #F8FAFC;
+}
+
+.landing-nav__user-name {
+  font-weight: 500;
+}
+
+.landing-nav__logout-btn {
+  color: #94A3B8;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.landing-nav__logout-btn:hover {
+  color: #EF4444;
+}
+
+.landing-nav__menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #F8FAFC;
+  padding: 6px;
+}
+
+/* Mobile Drawer */
+.landing-nav__mobile-drawer {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  background: #071329;
+  border-bottom: 1px solid #1E293B;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 999;
+}
+
+.landing-nav__mobile-link {
+  padding: 10px 14px;
+  color: #CBD5E1;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.landing-nav__mobile-link:hover {
+  background: #0B1F42;
+  color: #38BDF8;
+}
+
+@media (max-width: 992px) {
+  .landing-nav__links {
+    display: none;
+  }
+  .landing-nav__menu-btn {
+    display: block;
+  }
+}

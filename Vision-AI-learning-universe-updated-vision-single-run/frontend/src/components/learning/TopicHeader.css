@@ -1,0 +1,160 @@
+/* AI Learning Universe — Topic Header (Cinematic Deep Space) */
+
+.topic-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #1E293B;
+  margin-bottom: 24px;
+}
+
+/* Breadcrumb */
+.topic-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  color: #94A3B8;
+  flex-wrap: wrap;
+}
+
+.topic-breadcrumb__link {
+  color: #94A3B8;
+  transition: color var(--transition);
+}
+
+.topic-breadcrumb__link:hover {
+  color: #38BDF8;
+}
+
+.topic-breadcrumb__sep {
+  color: #475569;
+}
+
+.topic-breadcrumb__current {
+  color: #F8FAFC;
+  font-weight: 600;
+}
+
+/* Title & Toggle */
+.topic-header__main-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.topic-header__title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #F8FAFC;
+  line-height: 1.15;
+}
+
+.topic-header__subtitle {
+  font-size: 1.125rem;
+  color: #94A3B8;
+  margin-top: 6px;
+  max-width: 780px;
+  line-height: 1.5;
+}
+
+.topic-header__status-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: rgba(7, 19, 41, 0.8);
+  border: 1px solid #1E293B;
+  color: #94A3B8;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+}
+
+.topic-header__status-toggle:hover {
+  border-color: #38BDF8;
+  color: #F8FAFC;
+}
+
+.topic-header__status-toggle--completed {
+  border-color: rgba(16, 185, 129, 0.4);
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10B981;
+}
+
+/* Meta Cluster */
+.topic-header__meta-cluster {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.topic-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: rgba(3, 4, 10, 0.7);
+  border: 1px solid #1E293B;
+  color: #94A3B8;
+}
+
+/* Clickable Prerequisites */
+.topic-header__prereqs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.topic-header__prereqs-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748B;
+}
+
+.topic-header__prereqs-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.prereq-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background-color: rgba(11, 31, 66, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  color: #38BDF8;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.prereq-tag:hover {
+  background-color: #2563EB;
+  border-color: #38BDF8;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.text-emerald {
+  color: #10B981;
+}

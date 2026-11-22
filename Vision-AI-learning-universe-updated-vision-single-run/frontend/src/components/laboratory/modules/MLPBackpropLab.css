@@ -1,0 +1,100 @@
+/* MLPBackpropLab CSS */
+
+.mlp-lab-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.mlp-act-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mlp-act-label {
+  font-size: 0.75rem;
+  color: #94A3B8;
+  margin-right: 4px;
+}
+
+.btn-act-pill {
+  padding: 4px 12px;
+  background: #03040A;
+  border: 1px solid #1E293B;
+  border-radius: 4px;
+  color: #94A3B8;
+  font-size: 0.75rem;
+  font-family: 'JetBrains Mono', monospace;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-act-pill:hover {
+  color: #38BDF8;
+}
+
+.btn-act-pill--active {
+  background: #2563EB;
+  border-color: #38BDF8;
+  color: #FFFFFF;
+}
+
+.gradient-inspector-card {
+  background: rgba(7, 19, 41, 0.7);
+  border: 1px solid #1E293B;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gradient-card-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #F8FAFC;
+}
+
+.gradient-bars-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.layer-grad-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.72rem;
+}
+
+.layer-num {
+  width: 55px;
+  color: #94A3B8;
+}
+
+.grad-bar-track {
+  flex: 1;
+  height: 6px;
+  background: #1E293B;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.grad-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.grad-num {
+  font-family: 'JetBrains Mono', monospace;
+  color: #38BDF8;
+  width: 50px;
+  text-align: right;
+}

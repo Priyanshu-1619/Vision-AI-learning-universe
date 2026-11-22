@@ -1,0 +1,82 @@
+/* AI Learning Universe — Master Concept Learning Experience (Warm Dark Study Layout) */
+
+.concept-learning-workspace {
+  display: flex;
+  min-height: calc(100vh - var(--topbar-height));
+  width: 100%;
+  position: relative;
+  background-color: var(--bg);
+}
+
+.concept-learning-content-wrap {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  padding: 32px 36px 64px 36px;
+  gap: 36px;
+  min-width: 0;
+  max-width: 1400px;
+}
+
+.concept-learning-article {
+  flex: 1;
+  min-width: 0;
+  max-width: 920px; /* Comfortable reading width for educational platforms */
+}
+
+/* 404 Concept Not Found Screen */
+.concept-detail-not-found {
+  padding: 60px 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.concept-not-found-card {
+  max-width: 540px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px;
+}
+
+.concept-not-found__icon {
+  color: var(--accent-amber);
+}
+
+.concept-not-found-card h2 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+.concept-not-found-card p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+.concept-not-found-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1200px) {
+  .concept-learning-content-wrap {
+    padding: 24px 28px 48px 28px;
+    gap: 0;
+  }
+  .concept-learning-article {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 960px) {
+  .concept-learning-content-wrap {
+    padding: 16px 16px 40px 16px;
+  }
+}

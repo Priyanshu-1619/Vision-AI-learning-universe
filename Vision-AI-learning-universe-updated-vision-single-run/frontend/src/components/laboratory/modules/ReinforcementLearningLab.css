@@ -1,0 +1,43 @@
+/* ReinforcementLearningLab CSS */
+
+.rl-lab-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.rl-sliders-panel {
+  background: rgba(7, 19, 41, 0.7);
+  border: 1px solid #1E293B;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rl-slider-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.rl-slider-control {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rl-slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+.rl-slider-control input[type='range'] {
+  width: 100%;
+  accent-color: #38BDF8;
+  cursor: pointer;
+}

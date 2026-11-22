@@ -1,0 +1,119 @@
+/* AI Learning Universe — Master 3-Column Learning Workspace (Cinematic Deep Space) */
+
+.topic-workspace {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: var(--void-black, #000000);
+  color: var(--text-primary, #F8FAFC);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Columns */
+.topic-workspace__col {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.topic-workspace__col--left {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.topic-workspace__col--center {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 40px 32px 100px;
+  background: radial-gradient(circle at 50% 10%, rgba(7, 19, 41, 0.4), transparent 60%);
+}
+
+.topic-workspace__col--right {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+/* Center Stage Content Measure */
+.center-stage-container {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.center-stage-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.center-stage-section-title {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #F8FAFC;
+  letter-spacing: -0.02em;
+}
+
+/* Draggable Resize Handles */
+.workspace-resizer {
+  width: 6px;
+  cursor: col-resize;
+  background-color: #1E293B;
+  transition: background-color 0.2s ease;
+  z-index: 30;
+  flex-shrink: 0;
+}
+
+.workspace-resizer:hover,
+.workspace-resizer:active {
+  background-color: #38BDF8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1100px) {
+  .topic-workspace__col--right {
+    display: none;
+  }
+  .workspace-resizer--right {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .topic-workspace {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .topic-workspace__col {
+    height: auto;
+    position: static;
+  }
+
+  .topic-workspace__col--left {
+    width: 100% !important;
+    height: auto;
+  }
+
+  .workspace-resizer--left {
+    display: none;
+  }
+
+  .topic-workspace__col--center {
+    padding: 24px 16px 80px;
+  }
+}

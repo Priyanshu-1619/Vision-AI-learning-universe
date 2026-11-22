@@ -1,0 +1,63 @@
+/* AI Learning Universe — Topic Takeaways Card (Cinematic Deep Space) */
+
+.topic-takeaways-card {
+  background-color: rgba(7, 19, 41, 0.7);
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 28px;
+}
+
+.topic-takeaways-card__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.topic-takeaways-card__icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(3, 4, 10, 0.8);
+  border: 1px solid #1E293B;
+}
+
+.topic-takeaways-card__kicker {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #38BDF8;
+}
+
+.topic-takeaways-card__title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #F8FAFC;
+}
+
+.topic-takeaways-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topic-takeaways-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #CBD5E1;
+}
+
+.topic-takeaway-check {
+  flex-shrink: 0;
+  margin-top: 3px;
+}

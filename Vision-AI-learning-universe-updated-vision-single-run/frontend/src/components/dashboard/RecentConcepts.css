@@ -1,0 +1,32 @@
+/* Warm Dark Study — RecentConcepts */
+
+.recent-concepts {
+  display: flex;
+  flex-direction: column;
+}
+
+.recent-concepts .section-title {
+  font-family: var(--font-heading, 'Newsreader', Georgia, serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-primary, #F3F4F6);
+  margin-bottom: 16px;
+}
+
+.recent-concepts__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1000px) {
+  .recent-concepts__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .recent-concepts__grid {
+    grid-template-columns: 1fr;
+  }
+}

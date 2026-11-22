@@ -1,0 +1,314 @@
+.curriculum-sidebar {
+  width: 290px;
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  height: calc(100vh - var(--topbar-height));
+  position: sticky;
+  top: var(--topbar-height);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex-shrink: 0;
+  z-index: 40;
+}
+
+.curriculum-backdrop {
+  display: none;
+}
+
+.curriculum-sidebar__head {
+  padding: 18px 18px 14px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: var(--sidebar-bg);
+}
+
+.curriculum-sidebar__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.curriculum-sidebar__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.curriculum-sidebar__close-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.curriculum-sidebar__close-btn:hover {
+  color: var(--text-primary);
+  background-color: var(--surface-hover);
+}
+
+.curriculum-sidebar__title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.curriculum-sidebar__progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.curriculum-sidebar__progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.curriculum-sidebar__progress-info strong {
+  color: var(--text-secondary);
+}
+
+.curriculum-sidebar__bar-track {
+  height: 4px;
+  background-color: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.curriculum-sidebar__bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.curriculum-sidebar__search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.curriculum-sidebar__search:focus-within {
+  border-color: var(--accent-emerald);
+}
+
+.curriculum-sidebar__search-icon {
+  color: var(--text-muted);
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.curriculum-sidebar__search-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  font-family: var(--font-body);
+}
+
+.curriculum-sidebar__search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.curriculum-sidebar__search-clear {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.curriculum-sidebar__nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 10px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.curriculum-sidebar__empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.curriculum-chapter {
+  display: flex;
+  flex-direction: column;
+}
+
+.curriculum-chapter__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 10px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color var(--transition);
+}
+
+.curriculum-chapter__btn:hover {
+  background-color: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.curriculum-chapter__btn--active {
+  color: var(--text-primary);
+}
+
+.curriculum-chapter__name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.curriculum-chapter__name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.curriculum-chapter__count {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.curriculum-chapter__lessons {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 14px;
+  margin-top: 2px;
+  border-left: 1px solid var(--border);
+  margin-left: 12px;
+}
+
+.curriculum-lesson-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transition);
+}
+
+.curriculum-lesson-item:hover {
+  background-color: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.curriculum-lesson-item--active {
+  background-color: #1A222D;
+  color: #F3F4F6;
+  font-weight: 600;
+}
+
+.curriculum-lesson-item__status {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.curriculum-lesson-item__icon-done {
+  color: var(--accent-emerald);
+}
+
+.curriculum-lesson-item__icon-pending {
+  color: var(--text-muted);
+  opacity: 0.4;
+}
+
+.curriculum-lesson-item__title {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.curriculum-lesson-item__diff {
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background-color: var(--surface);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.curriculum-lesson-item__diff--b {
+  color: var(--accent-emerald);
+}
+
+.curriculum-lesson-item__diff--i {
+  color: var(--accent-sky);
+}
+
+.curriculum-lesson-item__diff--a {
+  color: var(--accent-amber);
+}
+
+/* Responsive Drawer for mobile */
+@media (max-width: 960px) {
+  .curriculum-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    height: 100vh;
+    z-index: 1000;
+    transform: translateX(-100%);
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--shadow-subtle);
+  }
+
+  .curriculum-sidebar--mobile-open {
+    transform: translateX(0);
+  }
+
+  .curriculum-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    z-index: 999;
+  }
+}

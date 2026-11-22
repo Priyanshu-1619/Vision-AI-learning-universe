@@ -1,0 +1,55 @@
+/* LabMetricsStrip CSS */
+
+.lab-metrics-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
+
+.metric-pill-card {
+  flex: 1;
+  min-width: 110px;
+  background: rgba(7, 19, 41, 0.7);
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transition: all 0.2s ease;
+}
+
+.metric-pill-card:hover {
+  border-color: rgba(56, 189, 248, 0.35);
+  background: rgba(11, 31, 66, 0.6);
+}
+
+.metric-pill-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.metric-pill-label {
+  font-size: 0.72rem;
+  color: #94A3B8;
+}
+
+.metric-pill-symbol {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: #64748B;
+}
+
+.metric-pill-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.metric-pill-sub {
+  font-size: 0.68rem;
+  color: #64748B;
+}

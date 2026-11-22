@@ -1,0 +1,133 @@
+/* AI Learning Universe — Topic Table of Contents (Cinematic Deep Space) */
+
+.topic-toc {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(7, 19, 41, 0.95);
+  border-right: 1px solid #1E293B;
+  transition: width 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.topic-toc--collapsed {
+  width: 54px;
+}
+
+.topic-toc__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 14px;
+  border-bottom: 1px solid #1E293B;
+  background-color: rgba(3, 4, 10, 0.7);
+}
+
+.topic-toc__title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.topic-toc__title {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #F8FAFC;
+  white-space: nowrap;
+}
+
+.topic-toc__badge {
+  font-size: 0.6875rem;
+  color: #38BDF8;
+  font-weight: 600;
+}
+
+.topic-toc__toggle-btn {
+  color: #94A3B8;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.topic-toc__toggle-btn:hover {
+  background-color: #0B1F42;
+  color: #F8FAFC;
+}
+
+.topic-toc__progress-wrap {
+  padding: 8px 14px;
+  border-bottom: 1px solid #1E293B;
+}
+
+.topic-toc__progress-bar {
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background-color: #03040A;
+  overflow: hidden;
+}
+
+.topic-toc__progress-fill {
+  height: 100%;
+  border-radius: 2px;
+  background-color: #22D3EE;
+  transition: width 0.3s ease;
+}
+
+.topic-toc__nav {
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.topic-toc__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #94A3B8;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition);
+  width: 100%;
+}
+
+.topic-toc__link:hover {
+  background-color: rgba(11, 31, 66, 0.8);
+  color: #F8FAFC;
+}
+
+.topic-toc__link--active {
+  background-color: rgba(37, 99, 235, 0.2);
+  color: #38BDF8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  font-weight: 600;
+}
+
+.topic-toc__link-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topic-toc__link-text {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

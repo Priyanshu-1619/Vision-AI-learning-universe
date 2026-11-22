@@ -1,0 +1,122 @@
+/* AI Learning Universe — Landing Platform Highlights (Cinematic Deep Space) */
+
+.landing-platform {
+  position: relative;
+  padding: 80px 24px;
+  background-color: transparent;
+  z-index: 5;
+}
+
+.landing-platform__container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.landing-platform__header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 52px;
+}
+
+.landing-platform__kicker {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #38BDF8;
+  margin-bottom: 12px;
+}
+
+.landing-platform__title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #F8FAFC;
+  margin-bottom: 12px;
+}
+
+.landing-platform__desc {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #94A3B8;
+}
+
+.landing-platform__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.platform-card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(7, 19, 41, 0.8);
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+  padding: 24px;
+  backdrop-filter: blur(8px);
+  transition: all var(--transition);
+}
+
+.platform-card:hover {
+  background-color: rgba(11, 31, 66, 0.95);
+  border-color: var(--pillar-accent);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+
+.platform-card__icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(3, 4, 10, 0.8);
+  border: 1px solid #1E293B;
+  margin-bottom: 16px;
+}
+
+.platform-card__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #F8FAFC;
+  margin-bottom: 8px;
+}
+
+.platform-card__desc {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #94A3B8;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.platform-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #38BDF8;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  transition: gap var(--transition);
+  margin-top: auto;
+}
+
+.platform-card__link:hover {
+  color: #F8FAFC;
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .landing-platform__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .landing-platform__grid {
+    grid-template-columns: 1fr;
+  }
+}

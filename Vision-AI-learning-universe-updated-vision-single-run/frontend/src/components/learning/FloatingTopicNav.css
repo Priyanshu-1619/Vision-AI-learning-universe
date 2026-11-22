@@ -1,0 +1,180 @@
+/* AI Learning Universe — Floating Topic Navigation (Cinematic Deep Space) */
+
+.floating-nav-root {
+  position: fixed;
+  bottom: 24px;
+  right: 28px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Floating Trigger Button */
+.floating-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(7, 19, 41, 0.95);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  color: #F8FAFC;
+  padding: 10px 18px;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6), 0 0 16px rgba(37, 99, 235, 0.25);
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+  position: relative;
+  transition: all var(--transition);
+}
+
+.floating-trigger-btn:hover {
+  background-color: #0B1F42;
+  border-color: #38BDF8;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7), 0 0 24px rgba(56, 189, 248, 0.4);
+}
+
+.floating-trigger-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #38BDF8;
+  box-shadow: 0 0 8px #38BDF8;
+}
+
+.floating-trigger-icon {
+  color: #38BDF8;
+}
+
+.floating-trigger-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Expandable Menu Window */
+.floating-nav-menu {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  right: 0;
+  width: 290px;
+  background-color: #071329;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 10px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+}
+
+.floating-nav-menu__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #1E293B;
+  background-color: rgba(3, 4, 10, 0.6);
+}
+
+.floating-nav-menu__title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #38BDF8;
+}
+
+.floating-nav-menu__close {
+  color: #94A3B8;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+}
+
+.floating-nav-menu__close:hover {
+  color: #F8FAFC;
+}
+
+.floating-nav-menu__body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Topic Step Controls */
+.floating-nav-topic-step {
+  display: flex;
+  gap: 8px;
+}
+
+.floating-step-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  background-color: rgba(3, 4, 10, 0.7);
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #F8FAFC;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.floating-step-btn:hover:not(:disabled) {
+  background-color: #0B1F42;
+  border-color: #38BDF8;
+  color: #38BDF8;
+}
+
+.floating-step-btn--disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.floating-nav-divider {
+  height: 1px;
+  background-color: #1E293B;
+  margin: 4px 0;
+}
+
+/* Links */
+.floating-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.floating-link-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: transparent;
+  color: #CBD5E1;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.floating-link-btn:hover {
+  background-color: #0B1F42;
+  color: #38BDF8;
+}
+
+.floating-link-btn--return {
+  color: #38BDF8;
+  font-weight: 600;
+}
+
+.floating-link-btn--return:hover {
+  background-color: rgba(37, 99, 235, 0.2);
+  color: #F8FAFC;
+}

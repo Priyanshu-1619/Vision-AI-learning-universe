@@ -1,0 +1,134 @@
+/* LabErrorBoundary CSS — Warm Dark Study Aesthetic */
+
+.lab-error-boundary-card {
+  margin: 32px auto;
+  max-width: 680px;
+  background-color: #171B22;
+  border: 1px solid #262C36;
+  border-radius: 8px;
+  padding: 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #F3F4F6;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  text-align: left;
+}
+
+.lab-error-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #F59E0B;
+  width: fit-content;
+}
+
+.text-amber {
+  color: #F59E0B;
+}
+
+.lab-error-title {
+  font-family: Newsreader, Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #F3F4F6;
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.lab-error-subtitle {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #B0B7C3;
+  margin: 0;
+}
+
+.lab-error-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.btn-lab-error {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.btn-lab-error--primary {
+  background-color: #10B981;
+  color: #0D0F12;
+}
+
+.btn-lab-error--primary:hover {
+  background-color: #059669;
+}
+
+.btn-lab-error--secondary {
+  background-color: #1E232C;
+  border-color: #262C36;
+  color: #F3F4F6;
+}
+
+.btn-lab-error--secondary:hover {
+  background-color: #28303C;
+  border-color: #38BDF8;
+  color: #38BDF8;
+}
+
+.btn-lab-error--ghost {
+  background: transparent;
+  color: #7C8594;
+  border-color: transparent;
+}
+
+.btn-lab-error--ghost:hover {
+  color: #B0B7C3;
+}
+
+.lab-error-details-box {
+  margin-top: 8px;
+  padding: 16px;
+  background-color: #0D0F12;
+  border: 1px solid #262C36;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.lab-error-msg-label {
+  font-weight: 600;
+  color: #7C8594;
+  margin-bottom: 4px;
+}
+
+.lab-error-code {
+  font-family: 'JetBrains Mono', monospace;
+  color: #EF4444;
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.lab-error-code--stack {
+  color: #7C8594;
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 0.6875rem;
+}
