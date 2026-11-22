@@ -1,0 +1,80 @@
+/* Landing Studio Error Boundary */
+.landing-stage-error-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  background: #171B22;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 1rem 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.landing-stage-error-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.landing-stage-error-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.landing-stage-error-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #F3F4F6;
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+.landing-stage-error-desc {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #B0B7C3;
+  line-height: 1.5;
+}
+
+.landing-stage-error-message {
+  display: block;
+  background: #0D0F12;
+  border: 1px solid #262C36;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.785rem;
+  color: #f87171;
+  word-break: break-all;
+}
+
+.landing-stage-error-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #10B981;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  margin-top: 4px;
+}
+
+.landing-stage-error-btn:hover {
+  background: #059669;
+  transform: translateY(-1px);
+}

@@ -12,15 +12,18 @@ from typing import Any, Dict
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
+from db_config import get_data_dir, get_db_path
+
 router = APIRouter(prefix="/api/progress", tags=["progress"])
 
-DATA_DIR = Path(os.environ.get("DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
-DB_PATH = DATA_DIR / "learner_progress.db"
+DATA_DIR = get_data_dir()
+DB_PATH = get_db_path()
 
 def get_db_connection():
     """Create SQLite connection and initialize schema if needed."""
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(DB_PATH))
+    db_path = get_db_path()
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
     with conn:
         conn.execute("""

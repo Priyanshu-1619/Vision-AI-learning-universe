@@ -22,6 +22,7 @@ from fastapi import APIRouter, Cookie, Header, HTTPException, Request, Response,
 from pydantic import BaseModel, Field
 
 from services import email_service
+from db_config import get_data_dir, get_db_path
 
 # Load environment variables
 try:
@@ -45,8 +46,8 @@ logger = logging.getLogger("ailu.auth")
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
-DATA_DIR = Path(os.environ.get("DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
-DB_PATH = DATA_DIR / "learner_progress.db"
+DATA_DIR = get_data_dir()
+DB_PATH = get_db_path()
 SECRET_KEY = os.environ.get("AUTH_SECRET_KEY", "ailu_master_secret_key_space_universe_2026")
 IS_PRODUCTION = os.environ.get("RENDER", "") != "" or os.environ.get("NODE_ENV") == "production"
 
@@ -63,8 +64,9 @@ SESSION_EXPIRY_DAYS = 30
 # ── Database Migration & Connection ─────────────────────────────────
 
 def get_db() -> sqlite3.Connection:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(DB_PATH))
+    db_path = get_db_path()
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
     migrate_db(conn)
     return conn

@@ -284,7 +284,8 @@ def auto_open_browser_when_ready(host: str, port: int) -> None:
 
 def parse_arguments() -> argparse.Namespace:
     """Parse command line flags and environment variables."""
-    default_host = os.environ.get("HOST", "127.0.0.1")
+    # Default host to 0.0.0.0 so both Render/cloud containers and local browsers work reliably
+    default_host = os.environ.get("HOST", "0.0.0.0")
     default_port = int(os.environ.get("PORT", "8000"))
 
     parser = argparse.ArgumentParser(
