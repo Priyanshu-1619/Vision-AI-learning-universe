@@ -1,0 +1,2 @@
+# AI Learning Universe — Master Python Dependencies (Root)
+-r Vision-AI-learning-universe-updated-vision-single-run/backend/requirements.txt

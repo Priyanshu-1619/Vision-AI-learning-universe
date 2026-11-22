@@ -7,9 +7,19 @@ echo "================================================================"
 echo "  AI LEARNING UNIVERSE — UNIFIED RENDER BUILD PROCESS"
 echo "================================================================"
 
+# If running at repository root where Vision-AI-learning-universe-updated-vision-single-run exists, navigate into it
+if [ -d "Vision-AI-learning-universe-updated-vision-single-run" ]; then
+  echo "[*] Navigating to application directory: Vision-AI-learning-universe-updated-vision-single-run"
+  cd "Vision-AI-learning-universe-updated-vision-single-run"
+fi
+
 echo "[1/4] Upgrading pip and installing Python dependencies..."
 python -m pip install --upgrade pip
-python -m pip install -r backend/requirements.txt
+if [ -f "requirements.txt" ]; then
+  python -m pip install -r requirements.txt
+elif [ -f "backend/requirements.txt" ]; then
+  python -m pip install -r backend/requirements.txt
+fi
 
 echo "[2/4] Installing frontend npm dependencies..."
 cd frontend
@@ -20,7 +30,9 @@ npm run build
 cd ..
 
 echo "[4/4] Verifying and priming concept knowledge database..."
-python backend/scripts/enrich_concepts.py
+if [ -f "backend/scripts/enrich_concepts.py" ]; then
+  python backend/scripts/enrich_concepts.py
+fi
 
 echo "================================================================"
 echo "  BUILD COMPLETE: Single-service application ready to launch!"

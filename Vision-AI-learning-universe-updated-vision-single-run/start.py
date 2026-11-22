@@ -346,6 +346,7 @@ def main() -> None:
         sys.stdout.isatty()
         and os.environ.get("ENVIRONMENT") != "production"
         and not os.environ.get("CI")
+        and not os.environ.get("RENDER")
         and not args.no_browser
     )
 
